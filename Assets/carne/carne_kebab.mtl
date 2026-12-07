@@ -1,0 +1,40 @@
+newmtl carne_queimada
+Ka 0 0 0
+Kd 0.169 0.090 0.047
+Ks 0.30 0.30 0.30
+Ns 40
+d 1
+illum 2
+
+newmtl carne_tostada
+Ka 0 0 0
+Kd 0.361 0.192 0.098
+Ks 0.35 0.35 0.35
+Ns 50
+d 1
+illum 2
+
+newmtl carne_media
+Ka 0 0 0
+Kd 0.541 0.337 0.204
+Ks 0.35 0.35 0.35
+Ns 50
+d 1
+illum 2
+
+newmtl carne_interior
+Ka 0 0 0
+Kd 0.706 0.510 0.369
+Ks 0.30 0.30 0.30
+Ns 40
+d 1
+illum 2
+
+newmtl carne_gordura
+Ka 0 0 0
+Kd 0.839 0.694 0.518
+Ks 0.50 0.50 0.50
+Ns 90
+d 1
+illum 2
+

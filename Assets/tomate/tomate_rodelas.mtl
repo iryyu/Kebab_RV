@@ -1,0 +1,80 @@
+newmtl tomate_pele
+Ka 0 0 0
+Kd 0.761 0.118 0.078
+Ks 0.60 0.60 0.60
+Ns 140
+d 1
+illum 2
+
+newmtl tomate_polpa
+Ka 0 0 0
+Kd 0.902 0.227 0.149
+Ks 0.45 0.45 0.45
+Ns 90
+d 1
+illum 2
+
+newmtl tomate_polpa_interior
+Ka 0 0 0
+Kd 0.937 0.353 0.212
+Ks 0.45 0.45 0.45
+Ns 90
+d 1
+illum 2
+
+newmtl tomate_pontos
+Ka 0 0 0
+Kd 0.969 0.647 0.522
+Ks 0.40 0.40 0.40
+Ns 80
+d 1
+illum 2
+
+newmtl tomate_septo
+Ka 0 0 0
+Kd 0.961 0.702 0.612
+Ks 0.45 0.45 0.45
+Ns 90
+d 1
+illum 2
+
+newmtl tomate_centro
+Ka 0 0 0
+Kd 0.957 0.882 0.827
+Ks 0.40 0.40 0.40
+Ns 80
+d 1
+illum 2
+
+newmtl tomate_placenta
+Ka 0 0 0
+Kd 0.941 0.643 0.392
+Ks 0.50 0.50 0.50
+Ns 100
+d 1
+illum 2
+
+newmtl tomate_cavidade
+Ka 0 0 0
+Kd 0.494 0.078 0.055
+Ks 0.50 0.50 0.50
+Ns 100
+d 1
+illum 2
+
+newmtl tomate_sementes
+Ka 0 0 0
+Kd 0.910 0.710 0.361
+Ks 0.50 0.50 0.50
+Ns 100
+d 1
+illum 2
+
+newmtl tomate_gel
+Ka 0 0 0
+Kd 0.824 0.220 0.122
+Ks 1.00 1.00 1.00
+Ns 500
+d 0.45
+illum 2
+

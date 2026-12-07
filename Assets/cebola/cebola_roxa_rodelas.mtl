@@ -1,0 +1,32 @@
+newmtl cebola_pele
+Ka 0 0 0
+Kd 0.420 0.070 0.320
+Ks 0.25 0.25 0.25
+Ns 60
+d 1
+illum 2
+
+newmtl cebola_transicao
+Ka 0 0 0
+Kd 0.780 0.480 0.680
+Ks 0.25 0.25 0.25
+Ns 60
+d 1
+illum 2
+
+newmtl cebola_carne
+Ka 0 0 0
+Kd 0.950 0.890 0.930
+Ks 0.25 0.25 0.25
+Ns 60
+d 1
+illum 2
+
+newmtl cebola_interior
+Ka 0 0 0
+Kd 0.880 0.760 0.860
+Ks 0.25 0.25 0.25
+Ns 60
+d 1
+illum 2
+

@@ -1,0 +1,72 @@
+newmtl tijolo_cinza_1
+Ka 0 0 0
+Kd 0.478 0.486 0.498
+Ks 0.10 0.10 0.10
+Ns 10
+d 1
+illum 2
+
+newmtl tijolo_cinza_2
+Ka 0 0 0
+Kd 0.416 0.424 0.439
+Ks 0.10 0.10 0.10
+Ns 10
+d 1
+illum 2
+
+newmtl tijolo_cinza_3
+Ka 0 0 0
+Kd 0.549 0.557 0.569
+Ks 0.10 0.10 0.10
+Ns 10
+d 1
+illum 2
+
+newmtl tijolo_cinza_4
+Ka 0 0 0
+Kd 0.333 0.341 0.357
+Ks 0.10 0.10 0.10
+Ns 10
+d 1
+illum 2
+
+newmtl argamassa
+Ka 0 0 0
+Kd 0.647 0.639 0.620
+Ks 0.05 0.05 0.05
+Ns 5
+d 1
+illum 2
+
+newmtl pedra_exterior
+Ka 0 0 0
+Kd 0.431 0.439 0.451
+Ks 0.10 0.10 0.10
+Ns 10
+d 1
+illum 2
+
+newmtl pedra_remate
+Ka 0 0 0
+Kd 0.518 0.525 0.541
+Ks 0.10 0.10 0.10
+Ns 10
+d 1
+illum 2
+
+newmtl chao_1
+Ka 0 0 0
+Kd 0.290 0.294 0.302
+Ks 0.15 0.15 0.15
+Ns 20
+d 1
+illum 2
+
+newmtl chao_2
+Ka 0 0 0
+Kd 0.322 0.325 0.333
+Ks 0.15 0.15 0.15
+Ns 20
+d 1
+illum 2
+

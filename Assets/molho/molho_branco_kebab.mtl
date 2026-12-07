@@ -1,0 +1,16 @@
+newmtl molho_branco
+Ka 0 0 0
+Kd 0.949 0.933 0.878
+Ks 0.35 0.35 0.35
+Ns 70
+d 1
+illum 2
+
+newmtl molho_ervas
+Ka 0 0 0
+Kd 0.247 0.420 0.169
+Ks 0.20 0.20 0.20
+Ns 30
+d 1
+illum 2
+

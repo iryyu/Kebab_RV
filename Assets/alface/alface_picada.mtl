@@ -1,0 +1,32 @@
+newmtl alface_escura
+Ka 0 0 0
+Kd 0.310 0.561 0.137
+Ks 0.45 0.45 0.45
+Ns 90
+d 1
+illum 2
+
+newmtl alface_media
+Ka 0 0 0
+Kd 0.490 0.722 0.227
+Ks 0.45 0.45 0.45
+Ns 90
+d 1
+illum 2
+
+newmtl alface_lima
+Ka 0 0 0
+Kd 0.663 0.831 0.353
+Ks 0.45 0.45 0.45
+Ns 90
+d 1
+illum 2
+
+newmtl alface_nervura
+Ka 0 0 0
+Kd 0.827 0.914 0.604
+Ks 0.35 0.35 0.35
+Ns 60
+d 1
+illum 2
+

@@ -1,0 +1,10 @@
+newmtl Bola_Basquete
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.25 0.25 0.25
+Ns 60
+d 1
+illum 2
+map_Kd bola_albedo.png
+map_Bump bola_normal.png
+bump bola_normal.png
